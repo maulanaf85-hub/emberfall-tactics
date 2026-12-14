@@ -1,0 +1,6 @@
+/* Emberfall Tactics page shell: the game itself is one canvas, fully offline. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #120d1c; color: #f5ead6; font-family: Georgia, 'Times New Roman', serif; }
+#wrap { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 12px; }
+#game { width: min(1280px, 98vw); height: auto; aspect-ratio: 1280 / 800; border: 2px solid rgba(255, 183, 3, 0.55); border-radius: 14px; box-shadow: 0 18px 60px rgba(0, 0, 0, 0.65), 0 0 42px rgba(255, 140, 50, 0.16); cursor: pointer; background: #171126; }
+#hint { margin: 0; font-size: 14px; color: #cbbf9f; text-align: center; }
